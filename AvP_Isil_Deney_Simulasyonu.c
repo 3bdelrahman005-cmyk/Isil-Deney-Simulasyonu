@@ -2,9 +2,6 @@
  * ALGORITMALAR VE PROGRAMLAMA - PROJE ODEVI
  * Isil Deney Simulasyonu
  * Dil: C
- *
- * Not: Ogrenci bilgilerini program acilisinda giriniz.
- * Tum deneyler, malzeme verileri ve hesaplamalar proje dokumanina gore hazirlanmistir.
  */
 
 #include <stdio.h>
